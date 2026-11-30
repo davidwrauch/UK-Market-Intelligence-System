@@ -1,51 +1,51 @@
 company_lower,job_type_category,posting_count,avg_salary_gap_pct,external_rating,external_review_count,external_rating_source,external_match_method
-jpmorganchase,employer,55,0.0952607329552355,4.1,18,google_places,api
-hackajob ltd,employer,35,0.0391395852595941,3,5,google_places,api
-harnham - data & analytics recruitment,recruiter,25,-0.0303454066667653,4.5,304,google_places,api
-addepar,employer,19,-0.06821527909434,4.7,3,google_places,api
-amazon,employer,19,-0.1686235329058861,3.5,86,google_places,api
-mercor,employer,16,-0.1745527867161554,3.2,9,google_places,api
-stantec,employer,14,-0.1687096707716136,4.4,7,google_places,api
-relay technologies,employer,12,-0.1909079082381974,,,google_places,no_match
-faculty ai,employer,11,-0.1446682625301407,4.8,13,google_places,api
-data idols,employer,10,0.1399998915381851,5,1,google_places,api
-blackrock,employer,9,0.0925368756011539,4.3,446,google_places,api
-g-research,employer,9,-0.08737358829489,3.9,33,google_places,api
-aecom,employer,9,-0.1384462616093116,5,8,google_places,api
-it online learning,training_or_spam,7,0.2121337691852626,,,google_places,filtered
-adecco,employer,7,0.1550602193062685,4.4,480,google_places,api
-monzo,employer,7,0.1487851813795499,2.4,267,google_places,api
-capitex,employer,7,-0.0333659852655916,3.8,10,google_places,api
-fdm group,employer,7,-0.1122572270786858,2.5,111,google_places,api
-tenth revolution group,employer,6,0.3185508307679346,5,1,google_places,api
-sterling bridge limited,employer,6,0.3042704779414312,5,20,google_places,api
-youlend,employer,6,0.1395038743729581,4.3,1512,google_places,api
-dwp digital,employer,6,0.1348138389931787,2.1,15,google_places,api
-bloomberg,employer,6,0.0968143414530083,4.6,1024,google_places,api
-preply,employer,6,0.0109530780671542,,,google_places,no_match
-trainline,employer,6,-0.0446508993843782,2.2,350,google_places,api
-motorola solutions,employer,6,-0.0595037560558328,5,1,google_places,api
-fanduel,employer,6,-0.0653898177303185,3.2,6,google_places,api
-royal london group,employer,6,-0.0886204549000995,1.4,74,google_places,api
-informed solutions,employer,6,-0.1089731491199527,3.8,11,google_places,api
-accenture,employer,6,-0.2048567805011469,4.4,8,google_places,api
-capco,employer,5,0.0686590846976362,4.6,42,google_places,api
-sword group,employer,5,-0.0513897281880338,3.8,16,google_places,api
-g mass,employer,5,-0.0934123364197981,,,google_places,no_match
-capgemini,employer,5,-0.1417656458828232,4.4,51,google_places,api
-meta,employer,5,-0.1452554705985682,3.8,122,google_places,api
-consula group ltd,employer,5,-0.1567309140709017,,,google_places,no_match
-thales,employer,5,-0.2126440698214705,,,google_places,no_match
-huxley associates,employer,4,0.6080898375526924,1,7,google_places,api
-s three management services limited,employer,4,0.502425073710552,3.5,21,google_places,api
-anaplan,employer,4,0.4646780486226518,3.8,14,google_places,api
-citigroup,employer,4,0.3403463051317508,3.5,19,google_places,api
-aig insurance,employer,4,0.2725026161029383,1.7,234,google_places,api
-the portfolio group,employer,4,0.2651274396727277,3.9,39,google_places,api
-global media group,employer,4,0.2323586774045723,4.3,9,google_places,api
-motability operations,employer,4,0.1244389897803694,3.4,51,google_places,api
-sainsbury's,employer,4,0.1077965654922877,,,google_places,no_match
-openai,employer,4,0.0602182832694389,3.3,115,google_places,api
-searchability  ltd,employer,4,0.0382859437593979,4.3,52,google_places,api
-qureight ltd,employer,4,-0.0051543813417381,,,google_places,no_match
-anson mccade,employer,4,-0.0192469722265213,3.1,20,google_places,api
+jpmorganchase,employer,56,0.1089289449102727,4.1,18,google_places,api
+hackajob ltd,employer,35,0.059724808049482,3,5,google_places,api
+harnham - data & analytics recruitment,recruiter,24,-0.03567481055465,4.5,304,google_places,api
+addepar,employer,20,-0.0858460069676934,4.4,9,google_places,api
+amazon,employer,18,-0.1650240180994132,3.5,86,google_places,api
+mercor,employer,16,-0.1672972132192571,3.2,9,google_places,api
+stantec,employer,14,-0.1497587205677876,4.4,7,google_places,api
+relay technologies,employer,12,-0.2218559986208493,,,google_places,no_match
+faculty ai,employer,11,-0.1251571756893611,4.8,13,google_places,api
+data idols,employer,10,0.1752141980100996,5,1,google_places,api
+aecom,employer,9,-0.1225780794202356,4.3,25,google_places,api
+blackrock,employer,8,0.1026095642063312,4.3,446,google_places,api
+g-research,employer,8,-0.0301147194865074,3.9,33,google_places,api
+it online learning,training_or_spam,7,0.2015982186201604,,,google_places,filtered
+adecco,employer,7,0.1345140383793623,4.4,480,google_places,api
+monzo,employer,7,0.0832739313019462,2.4,268,google_places,api
+capitex,employer,7,-0.0155301290443431,3.8,10,google_places,api
+fdm group,employer,7,-0.1006699305383776,2.5,111,google_places,api
+tenth revolution group,employer,6,0.2713743285850821,5,1,google_places,api
+sterling bridge limited,employer,6,0.1877760666237556,5,20,google_places,api
+dwp digital,employer,6,0.1692435827365788,2.1,15,google_places,api
+youlend,employer,6,0.1185804079682839,4.3,1512,google_places,api
+preply,employer,6,0.0331134088897102,,,google_places,no_match
+motorola solutions,employer,6,-0.0262717411774714,5,1,google_places,api
+trainline,employer,6,-0.0382352656814164,2.2,350,google_places,api
+fanduel,employer,6,-0.0628862936500289,3.2,6,google_places,api
+royal london group,employer,6,-0.0824140730439781,1.4,74,google_places,api
+informed solutions,employer,6,-0.0880332735956051,3.8,11,google_places,api
+accenture,employer,6,-0.1867479550425305,4.4,8,google_places,api
+capco,employer,5,0.099596430834631,4.6,42,google_places,api
+g mass,employer,5,-0.089624335281597,,,google_places,no_match
+capgemini,employer,5,-0.1254055547262535,4.2,18,google_places,api
+meta,employer,5,-0.1608964420387728,3.8,122,google_places,api
+consula group ltd,employer,5,-0.1876712180645417,,,google_places,no_match
+thales,employer,5,-0.2295264181828772,5,5,google_places,api
+anaplan,employer,4,0.491032165684549,4.8,29,google_places,api
+huxley associates,employer,4,0.4155112280785863,1,7,google_places,api
+citigroup,employer,4,0.3729854400347157,2.3,253,google_places,api
+global media group,employer,4,0.2565695250415556,4.3,9,google_places,api
+the portfolio group,employer,4,0.2543882061480026,4.6,74,google_places,api
+aig insurance,employer,4,0.2149351891134666,1.7,235,google_places,api
+sainsbury's,employer,4,0.187608481994743,,,google_places,no_match
+motability operations,employer,4,0.1210198435313552,3.4,51,google_places,api
+openai,employer,4,0.0723077503298321,3.3,115,google_places,api
+searchability  ltd,employer,4,0.0298094471516139,4.3,52,google_places,api
+robert half,employer,4,-0.0153869429274181,2.2,10,google_places,api
+sword group,employer,4,-0.0190100682399025,3.8,16,google_places,api
+elsevier,employer,4,-0.0273844874353125,1.7,6,google_places,api
+mpb,employer,4,-0.0378971367098786,4.7,3395,google_places,api
+itol recruit,recruiter,4,-0.0488125603788226,,,google_places,no_match
